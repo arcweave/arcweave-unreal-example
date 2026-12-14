@@ -1,7 +1,18 @@
+# Ignore IDE / editor files (at any level)
+.vs/
+.vscode/
+.idea/
+*.code-workspace
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+*.sln
+
+# Ignore stray logs at the repo root
+/*.log
+
 # Ignore project files
-/ArcweaveDemo/.vs/
-/ArcweaveDemo/.vscode/
-/ArcweaveDemo/.idea/
 /ArcweaveDemo/ArcweaveDemo.sln
 /ArcweaveDemo/ArcweaveDemo.sln.DotSettings.user
 /ArcweaveDemo/.vsconfig
