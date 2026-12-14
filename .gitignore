@@ -45,6 +45,7 @@ node_modules/
 
 # ignore packaged builds
 /ArcweaveDemo/PackagedBuilds/*
+/ArcweaveDemo/Packages/*
 
 #ignore python cache
 /ArcweaveDemo/Scripts/py_scripts/__pycache__/*
